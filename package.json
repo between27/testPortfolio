@@ -1,11 +1,13 @@
 {
-  "name": "portfolio",
+  "name": "aboudebug-portfolio",
   "private": true,
+  "description": "Portfolio d'Aboubacar Mamane Ibrahim, développeur full-stack",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/finalize-build.mjs",
+    "sync:github": "node scripts/sync-github.mjs",
     "tsc": "tsc -b",
     "lint": "eslint .",
     "preview": "vite preview"

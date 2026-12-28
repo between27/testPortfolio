@@ -339,3 +339,86 @@ export function WorldIcon(props: React.SVGProps<SVGSVGElement>) {
     </svg>
   );
 }
+
+export function IonicIcon(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      height="1em"
+      width="1em"
+      {...props}
+    >
+      <path d="M12 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6Zm6.95-2.15a1.95 1.95 0 1 0 0-3.9 1.95 1.95 0 0 0 0 3.9Z" />
+      <path d="M21.25 7.45a.75.75 0 0 0-1.32.71A8.85 8.85 0 1 1 15.84 4.07a.75.75 0 1 0 .71-1.32A10.35 10.35 0 1 0 21.25 7.45Z" />
+    </svg>
+  );
+}
+
+export function CapacitorIcon(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      height="1em"
+      width="1em"
+      {...props}
+    >
+      <path d="M22.2 4.8 19.2 1.8l-5.7 5.7-3.8-3.8-2.1 2.1 10.6 10.6 2.1-2.1-3.8-3.8 5.7-5.7ZM1.8 19.2l3 3 5.7-5.7 3.8 3.8 2.1-2.1L5.8 7.6 3.7 9.7l3.8 3.8-5.7 5.7Z" />
+    </svg>
+  );
+}
+
+export function IntellijIcon(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      height="1em"
+      width="1em"
+      {...props}
+    >
+      <path d="M2 2h20v20H2V2Zm2.2 2.2v15.6h15.6V4.2H4.2Zm2.3 11.4h6v1.6h-6v-1.6Zm.1-8.8h3.7v1.4H9.3v4h1v1.4H6.6v-1.4h1v-4h-1V6.8Zm6.3 0h1.8v4.3c0 1.6-.9 2.6-2.5 2.6-.9 0-1.6-.3-2.1-.9l1-1.1c.3.3.6.5 1 .5.5 0 .8-.3.8-1V6.8Z" />
+    </svg>
+  );
+}
+
+export function OpenCodeIcon(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.9}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      height="1em"
+      width="1em"
+      {...props}
+    >
+      <rect x="3" y="4" width="18" height="16" rx="3" />
+      <path d="m8 10 3 2.5L8 15" />
+      <path d="M13 15h3.5" />
+    </svg>
+  );
+}
+
+export function AntigravityIcon(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.9}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      height="1em"
+      width="1em"
+      {...props}
+    >
+      <path d="M4.5 19 12 4l7.5 15" />
+      <path d="M7.5 14.5c2.6-1.4 6.4-1.4 9 0" />
+      <circle cx="12" cy="10.2" r="1.2" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
